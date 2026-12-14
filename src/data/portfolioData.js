@@ -15,7 +15,7 @@ export const personalData = {
   github: "https://github.com/Lakshyadu",
   linkedin: "https://linkedin.com/in/lakshya-dubey",
   avatar: "/image65.jpg",
-  resumeUrl: "/lakshya_resume_2026.pdf"
+  resumeUrl: "/lakshya_resumeeeeee.pdf"
 };
 
 export const statsData = [
