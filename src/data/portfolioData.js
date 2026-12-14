@@ -187,6 +187,25 @@ export const projectsData = [
       metrics: ["Binary Fault Classification Pipeline", "3 Classification Models Compared", "Accuracy, Precision and Recall Evaluated"],
       techStack: ["Python", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Jupyter Notebook"]
     }
+  },
+   {
+    id: 6,
+    title: "MOvie Recomendation System",
+    date: "november 2026",
+    category: "Machine Learning",
+    categoryKey: "ml",
+    image: "/assets/movie.jpeg",
+    description: "Developed a Movie Recommendation System that suggests personalized movies to users based on their preferences, ratings, and viewing history using machine learning techniques.",
+    tags: ["Python", "Scikit-learn", "Pandas", "NumPy", "Fast API", "Docker","Flask"],
+    demoUrl: "https://github.com/Lakshyadu/Movie-Recommendation-System.git ",
+    githubUrl: "https://github.com/Lakshyadu",
+    featured: true,
+    fullDetails: {
+      challenge: "Faced challenges in handling missing data, improving recommendation accuracy, and generating relevant movie suggestions based on user preferences.",
+      solution: "Applied data preprocessing, feature engineering, and similarity-based filtering techniques to improve recommendation accuracy and deliver more relevant movie suggestions.",
+      metrics: ["Personalized Movie Recommendation Pipeline", "Content-Based Filtering Model Implemented", "Movie Similarity and Recommendation Accuracy Evaluated"],
+      techStack: ["Python", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Jupyter Notebook",]
+    }
   }
 ];
 
@@ -226,6 +245,15 @@ export const experienceData = [
     location: "Remote",
     description: "Collected, cleaned, and structured raw datasets using Python (Pandas, NumPy) and SQL to prepare them for analysis, improving data accuracy and consistency for downstream reporting",
     technologies: ["Generative AI", "Automated Workflows", "Enterprise Dashboards", "Data Analytics"]
+  },
+   {
+    id: 5,
+    period: "July 2024-Aug 2024",
+    role: "MERN Stack Developer",
+    company: "Analyze Infotech Private limited",
+    location: "Lucknow",
+    description: "I worked as a MERN Stack Developer, responsible for developing both frontend and backend components of the application. My responsibilities included building responsive UI components using React.js, developing REST APIs using Node.js and Express.js, managing application data through MongoDB, implementing authentication, and ensuring smooth communication between frontend and backend.",
+    technologies: ["Generative AI", "Automated Workflows", "Enterprise Dashboards", "MERN Stack"]
   }
 ];
 
